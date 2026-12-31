@@ -1,4 +1,4 @@
-module github.com/firstatlast/pulumi-exedev/provider
+module github.com/itzcull/pulumi-exedev/provider
 
 go 1.26.4
 

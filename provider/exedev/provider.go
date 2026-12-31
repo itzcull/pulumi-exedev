@@ -12,14 +12,14 @@ const Name = "exedev"
 // NewProvider builds the exe.dev provider.
 func NewProvider() (p.Provider, error) {
 	return infer.NewProviderBuilder().
-		WithNamespace("firstatlast").
+		WithNamespace("itzcull").
 		WithDisplayName("exe.dev").
 		WithDescription("A Pulumi provider for managing exe.dev VMs.").
 		WithHomepage("https://exe.dev").
-		WithRepository("https://github.com/firstatlast/pulumi-exedev").
-		WithPublisher("firstatlast").
-		WithPluginDownloadURL("github://api.github.com/firstatlast/pulumi-exedev").
-		WithGoImportPath("github.com/firstatlast/pulumi-exedev/sdk/go/exedev").
+		WithRepository("https://github.com/itzcull/pulumi-exedev").
+		WithPublisher("itzcull").
+		WithPluginDownloadURL("github://api.github.com/itzcull/pulumi-exedev").
+		WithGoImportPath("github.com/itzcull/pulumi-exedev/sdk/go/exedev").
 		WithLicense("Apache-2.0").
 		WithKeywords("exe.dev", "vm", "compute", "category/cloud").
 		WithConfig(infer.Config(&Config{})).

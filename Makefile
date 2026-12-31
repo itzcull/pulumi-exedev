@@ -1,5 +1,5 @@
 PROVIDER      := pulumi-resource-exedev
-VERSION       ?= 0.3.0
+VERSION       ?= 0.3.1-itzcull.1
 PKG           := exedev
 PROVIDER_PATH := provider
 BIN           := bin/$(PROVIDER)
@@ -20,7 +20,7 @@ schema: build
 ## generate all SDKs
 sdk: sdk_go sdk_nodejs
 
-GO_SDK_MOD := github.com/firstatlast/pulumi-exedev/sdk/go
+GO_SDK_MOD := github.com/itzcull/pulumi-exedev/sdk/go
 
 sdk_go: build
 	rm -rf sdk/go
@@ -38,7 +38,7 @@ sdk_nodejs: build
 
 ## install the plugin locally for `pulumi up` testing
 install: build
-	pulumi plugin install resource $(PKG) $(VERSION) --file ./$(BIN)
+	pulumi plugin install resource $(PKG) $(VERSION) --exact --file ./$(BIN)
 
 ## run unit tests
 test:

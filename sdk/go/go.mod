@@ -1,4 +1,4 @@
-module github.com/firstatlast/pulumi-exedev/sdk/go
+module github.com/itzcull/pulumi-exedev/sdk/go
 
 go 1.26.4
 

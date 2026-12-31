@@ -1,4 +1,4 @@
-import * as exedev from "@firstatlast/exedev";
+import * as exedev from "@itzcull/exedev";
 
 // A persistent Linux VM on exe.dev.
 const vm = new exedev.Vm("dev", {

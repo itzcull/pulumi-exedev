@@ -6,21 +6,22 @@ layout: installation
 
 ## Installation
 
-Add the provider to a project with:
+From a reviewed checkout of [itzcull/pulumi-exedev](https://github.com/itzcull/pulumi-exedev),
+build and install the plugin:
 
 ```bash
-pulumi package add exedev
+make install
 ```
 
-This installs the plugin (from the provider's GitHub Releases via the schema's
-`pluginDownloadURL`) and generates a local SDK in your project language — TypeScript,
-Python, Go, C#, Java or YAML. The exe.dev provider is a native provider, so the SDK for
-any supported language is produced from the package schema on demand; no per-language
-package needs to be published to a language registry.
+From the consuming Pulumi project, generate the SDK from the same binary:
 
-The Go SDK is also importable directly at
-`github.com/firstatlast/pulumi-exedev/sdk/go/exedev` and the TypeScript SDK is generated
-under the `@firstatlast/exedev` name.
+```bash
+pulumi package add /path/to/pulumi-exedev/bin/pulumi-resource-exedev
+```
+
+The TypeScript package is `@itzcull/exedev`. The Go import path is
+`github.com/itzcull/pulumi-exedev/sdk/go/exedev`. Until the fork publishes a release,
+install the same build on each machine that runs Pulumi.
 
 ## Configuration
 
