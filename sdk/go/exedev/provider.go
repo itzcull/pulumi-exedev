@@ -7,7 +7,7 @@ import (
 	"context"
 	"reflect"
 
-	"github.com/firstatlast/pulumi-exedev/sdk/go/exedev/internal"
+	"github.com/itzcull/pulumi-exedev/sdk/go/exedev/internal"
 	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
 )
 

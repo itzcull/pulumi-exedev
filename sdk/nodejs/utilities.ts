@@ -53,7 +53,7 @@ export function getVersion(): string {
 
 /** @internal */
 export function resourceOptsDefaults(): any {
-    return { version: getVersion(), pluginDownloadURL: "github://api.github.com/firstatlast/pulumi-exedev" };
+    return { version: getVersion(), pluginDownloadURL: "github://api.github.com/itzcull/pulumi-exedev" };
 }
 
 /** @internal */

@@ -1,6 +1,6 @@
 {
   "resource": true,
   "name": "exedev",
-  "version": "0.3.0",
-  "server": "github://api.github.com/firstatlast/pulumi-exedev"
+  "version": "0.3.1-itzcull.1",
+  "server": "github://api.github.com/itzcull/pulumi-exedev"
 }

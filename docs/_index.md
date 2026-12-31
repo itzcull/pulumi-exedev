@@ -14,7 +14,7 @@ The exe.dev provider for Pulumi lets you provision and manage
 {{% choosable language typescript %}}
 
 ```typescript
-import * as exedev from "@firstatlast/exedev";
+import * as exedev from "@itzcull/exedev";
 
 const vm = new exedev.Vm("dev", {
     image: "ubuntu:22.04",
@@ -36,7 +36,7 @@ export const ssh = vm.sshDest;
 package main
 
 import (
-	"github.com/firstatlast/pulumi-exedev/sdk/go/exedev"
+	"github.com/itzcull/pulumi-exedev/sdk/go/exedev"
 	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
 )
 
@@ -66,6 +66,9 @@ func main() {
 resources:
   dev:
     type: exedev:index:Vm
+    options:
+      version: 0.3.1-itzcull.1
+      pluginDownloadURL: github://api.github.com/itzcull/pulumi-exedev
     properties:
       image: ubuntu:22.04
       cpu: 2

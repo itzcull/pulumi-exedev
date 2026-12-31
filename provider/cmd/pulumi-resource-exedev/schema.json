@@ -1,7 +1,7 @@
 {
   "name": "exedev",
   "displayName": "exe.dev",
-  "version": "0.3.0",
+  "version": "0.3.1-itzcull.1",
   "description": "A Pulumi provider for managing exe.dev VMs.",
   "keywords": [
     "exe.dev",
@@ -11,17 +11,17 @@
   ],
   "homepage": "https://exe.dev",
   "license": "Apache-2.0",
-  "repository": "https://github.com/firstatlast/pulumi-exedev",
-  "pluginDownloadURL": "github://api.github.com/firstatlast/pulumi-exedev",
-  "publisher": "firstatlast",
-  "namespace": "firstatlast",
+  "repository": "https://github.com/itzcull/pulumi-exedev",
+  "pluginDownloadURL": "github://api.github.com/itzcull/pulumi-exedev",
+  "publisher": "itzcull",
+  "namespace": "itzcull",
   "language": {
     "csharp": {
       "respectSchemaVersion": true
     },
     "go": {
       "generateResourceContainerTypes": true,
-      "importBasePath": "github.com/firstatlast/pulumi-exedev/sdk/go/exedev",
+      "importBasePath": "github.com/itzcull/pulumi-exedev/sdk/go/exedev",
       "respectSchemaVersion": true
     },
     "nodejs": {

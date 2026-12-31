@@ -6,12 +6,12 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/firstatlast/pulumi-exedev/provider/exedev"
+	"github.com/itzcull/pulumi-exedev/provider/exedev"
 )
 
 // Version is the provider version. It is overridden at build time via
 // -ldflags "-X main.Version=x.y.z".
-var Version = "0.3.0"
+var Version = "0.3.1-itzcull.1"
 
 func main() {
 	provider, err := exedev.NewProvider()

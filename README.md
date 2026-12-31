@@ -2,6 +2,9 @@
 
 A [Pulumi](https://www.pulumi.com) provider for managing [exe.dev](https://exe.dev) VMs as infrastructure as code.
 
+This fork uses [itzcull/pulumi-exedev](https://github.com/itzcull/pulumi-exedev) for plugin downloads.
+See [installation](docs/installation-configuration.md) to build from a reviewed commit.
+
 > Status: **early development** — API surface and resource schema are still stabilizing.
 
 ## What it manages
@@ -56,7 +59,7 @@ provider/     Go module: the provider plugin (pulumi-resource-exedev)
   exedev/     client.go (exec API), config.go, vm.go (resource), provider.go
   cmd/        plugin entrypoint (main.go)
 sdk/go/       generated + compilable Go SDK (own module)
-sdk/nodejs/   generated + compilable TypeScript SDK (@firstatlast/exedev)
+sdk/nodejs/   generated + compilable TypeScript SDK (@itzcull/exedev)
 examples/     Go and TypeScript usage examples
 ```
 
@@ -96,13 +99,12 @@ parsing. The full lifecycle has been verified live against the exe.dev API:
 
 ## Releasing
 
-Plugin binaries are published to GitHub Releases and the schema's
-`pluginDownloadURL` points there, so `pulumi package add exedev` (and the generated
-SDKs) auto-install the correct plugin.
+The generated SDKs expect binaries from [this fork's releases](https://github.com/itzcull/pulumi-exedev/releases).
+Keep the fork's version distinct from upstream so the plugins use separate cache entries.
 
 1. Bump versions (SDK `package.json`, any version references) and regenerate SDKs
    with `make sdk`.
-2. Tag and push: `git tag v0.1.0 && git push origin v0.1.0`. The `release` workflow
+2. After reviewing and enabling the `release` workflow, push the matching `v` tag. The workflow
    cross-compiles for linux/darwin/windows (amd64+arm64), packages
    `pulumi-resource-exedev-vX.Y.Z-<os>-<arch>.tar.gz`, and creates the GitHub Release.
 3. To list on the Pulumi Registry, open a PR to

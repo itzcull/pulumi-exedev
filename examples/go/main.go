@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/firstatlast/pulumi-exedev/sdk/go/exedev"
+	"github.com/itzcull/pulumi-exedev/sdk/go/exedev"
 	"github.com/pulumi/pulumi/sdk/v3/go/pulumi"
 )
 
